@@ -11,9 +11,13 @@
 </p>
 
 # HimitsuObfuscator
-a lightweight, stable, gpl-free llvm-17 obfuscator for linux.
+a gpl-free c/c++ obfuscator (llvm 17 based, whitelist-driven)
 
-<img src="https://raw.githubusercontent.com/HimitsuShell/Himitsu/refs/heads/main/assets/features_obfuscation.png" width="200"><br>
+Every obfuscation pass uses a whitelist. Only instructions known to be safe are obfuscated, helping keep builds and programs stable.
+
+The project was developed without using GPL, AGPL, or other licenses that may restrict commercial use.
+
+<img src="https://raw.githubusercontent.com/HimitsuShell/HimitsuShell/refs/heads/main/assets/features_obfuscation_2.png" width="200"><br>
 <sub><b>Block Flow Graph (Ghidra)</b></sub>
 
 ## Usage
@@ -71,5 +75,7 @@ void test1() { printf("Hello World!"); }
 - **sponsors:** Supported by the [Pyeongtaek Industrial Promotion Agency](https://pipabiz.or.kr/web/main/index.do) (South Korea), a government-affiliated public institution.
 - **license:**
   - [MIT License](https://github.com/HimitsuShell/HimitsuObfuscator/blob/main/LICENSE)
-  - all copyleft (gpl/agpl) removed. fully commercial-safe.
+  - all copyleft (gpl/agpl) removed. fully safe for commercial use.
+  - this repository provides prebuilt binaries, not the source code for the obfuscation passes.
   - `[HimitsuShell CE]` notice applies to HimitsuShell only, not HimitsuObfuscator.
+- **adoption inquiries:** For business inquiries, please contact us at hjyun@mushsw.com. We can provide information about pricing, setup, and commit history upon request.
