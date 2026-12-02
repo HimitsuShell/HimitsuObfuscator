@@ -11,7 +11,7 @@
 </p>
 
 # HimitsuObfuscator
-a gpl-free c/c++ obfuscator (llvm 17 based, whitelist-driven)
+a gpl-free, whitelist-driven c/c++ obfuscator with llvm 17 (anti-reversing, binary hardening)
 
 Every obfuscation pass uses a whitelist. Only instructions known to be safe are obfuscated, helping keep builds and programs stable.
 
